@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Clockwork Conservatory — Spot the Difference</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true"><span></span></div>
+      <div>
+        <h1>The Clockwork Conservatory</h1>
+        <p id="sceneName">Scene 1 · Glasshouse Dawn</p>
+      </div>
+    </div>
+    <div class="stat" id="remainStat"><label>Differences left</label><strong id="remain">7</strong></div>
+    <div class="stat"><label>Time</label><strong id="clock">2:30</strong></div>
+    <div class="stat"><label>Score</label><strong id="score">0</strong></div>
+    <div class="stat streak"><label>Streak</label><strong id="streak">×1</strong></div>
+  </header>
+
+  <main id="stage">
+    <section class="panel" id="panelA">
+      <div class="panel-tag">Original</div>
+      <canvas id="canvasA" width="1000" height="700" aria-label="Original picture. Click a difference."></canvas>
+    </section>
+    <div id="divider" aria-hidden="true"><span>≠</span></div>
+    <section class="panel" id="panelB">
+      <div class="panel-tag alt">Twin</div>
+      <canvas id="canvasB" width="1000" height="700" aria-label="Twin picture. Click a difference."></canvas>
+    </section>
+    <div id="toast" role="status"></div>
+    <div id="overlay"></div>
+  </main>
+
+  <footer id="bottombar">
+    <div id="pips" aria-label="Found differences"></div>
+    <p id="instruction">Click a spot that differs between the two pictures. A wrong click costs 5 seconds.</p>
+    <div class="controls">
+      <button id="hintBtn" type="button">Hint <kbd>H</kbd> <span id="hintCount">3</span></button>
+      <button id="pauseBtn" type="button">Pause <kbd>P</kbd></button>
+      <button id="restartBtn" type="button">Restart <kbd>R</kbd></button>
+      <button id="soundBtn" type="button">Sound on</button>
+    </div>
+  </footer>
+  <div id="progressWrap"><div id="progress"></div></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
